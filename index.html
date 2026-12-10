@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7ff">
+<meta name="description" content="Una guía práctica para aprender a trabajar mejor: pensar, planificar, concentrarse, perseverar, mejorar y reflexionar.">
+<title>Mi forma de trabajar · 7 pasos para aprender y mejorar</title>
+<style>
+:root{
+ --ink:#17213b;--muted:#66708a;--paper:#f6f7fc;--white:#fff;--line:#e7eaf3;
+ --blue:#5577ef;--blue-soft:#edf1ff;--orange:#f4a340;--orange-soft:#fff3e2;
+ --green:#35a889;--green-soft:#e8f7f2;--pink:#e979a5;--pink-soft:#fff0f5;
+ --purple:#9270d8;--purple-soft:#f2edff;--teal:#39a9bd;--teal-soft:#e8f7fa;
+ --shadow:0 12px 35px rgba(34,48,88,.08);--radius:22px;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.03em}
+.brand-mark{width:36px;height:36px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:18px}
+.navlinks{display:flex;gap:20px;align-items:center;font-size:14px;font-weight:700;color:var(--muted)}
+.navlinks a:hover{color:var(--blue)}.menu-btn{display:none;border:0;background:var(--blue-soft);color:var(--blue);padding:9px 12px;border-radius:12px;font-weight:800}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.hero{padding:62px 0 42px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:#eaf0ff;color:#4564d4;font-size:12px;font-weight:850;letter-spacing:.09em;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,72px);line-height:.99;letter-spacing:-.065em;margin:20px 0 18px;max-width:720px}
+h1 span{color:var(--blue)}
+.lead{font-size:19px;color:var(--muted);max-width:620px;line-height:1.55}
+.quote{margin:25px 0 28px;padding:16px 20px;border-left:4px solid var(--orange);background:#fff;border-radius:0 15px 15px 0;font-size:17px;font-weight:750;max-width:600px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 17px;border-radius:13px;border:1px solid var(--line);font-weight:800;font-size:14px;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--ink);color:#fff;border-color:var(--ink)}.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-light{background:#fff}.btn-light:hover{border-color:var(--blue);color:var(--blue)}
+.hero-art{position:relative;min-height:390px;border-radius:32px;background:linear-gradient(145deg,#e9efff,#f4edff 55%,#fff2e4);display:grid;place-items:center;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.55)}
+.hero-art:before{width:270px;height:270px;right:-60px;top:-75px}.hero-art:after{width:180px;height:180px;left:-60px;bottom:-55px}
+.hero-art svg{width:min(90%,440px);height:auto;position:relative;z-index:1}
+.floating{position:absolute;z-index:2;background:#fff;border:1px solid rgba(255,255,255,.8);border-radius:15px;padding:10px 14px;box-shadow:var(--shadow);font-size:13px;font-weight:850}
+.float-a{top:34px;left:25px;transform:rotate(-5deg)}.float-b{right:22px;bottom:40px;transform:rotate(4deg)}
+.section{padding:46px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:900;color:var(--blue)}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.08;letter-spacing:-.045em;margin:7px 0 8px}
+.section-desc{margin:0;color:var(--muted);max-width:650px}
+.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 4px 18px rgba(34,48,88,.035);transition:.2s;display:flex;flex-direction:column;min-height:245px}
+.step-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6dcf3}
+.step-top{display:flex;align-items:center;justify-content:space-between}
+.step-num{font-size:12px;font-weight:900;color:var(--muted);letter-spacing:.08em}
+.step-icon{width:54px;height:54px;border-radius:17px;display:grid;place-items:center}
+.step-icon svg{width:34px;height:34px}
+.step-card h3{margin:16px 0 6px;font-size:19px;letter-spacing:-.025em}
+.step-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.card-link{margin-top:auto;padding-top:16px;color:var(--blue);font-size:13px;font-weight:850}
+.c1 .step-icon{background:var(--blue-soft)}.c2 .step-icon{background:var(--orange-soft)}.c3 .step-icon{background:var(--purple-soft)}.c4 .step-icon{background:var(--teal-soft)}
+.c5 .step-icon{background:var(--pink-soft)}.c6 .step-icon{background:var(--green-soft)}.c7 .step-icon{background:#fff2e6}
+.quick{background:#17213b;color:#fff;border-radius:28px;padding:30px;margin:18px 0}
+.quick .kicker{color:#aebeff}.quick h2{color:#fff}.quick .section-desc{color:#c3cbe0}
+.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.quick-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:16px;border-radius:16px;text-align:left;color:#fff;cursor:pointer;transition:.2s}
+.quick-item:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
+.quick-item .emoji{font-size:25px;display:block;margin-bottom:8px}.quick-item strong{display:block;font-size:15px}.quick-item small{display:block;color:#c3cbe0;margin-top:4px;font-size:12px}
+.panel-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.panel h3{font-size:21px;margin:0 0 7px;letter-spacing:-.03em}.panel>p{margin:0 0 16px;color:var(--muted)}
+.protocol{list-style:none;padding:0;margin:0;counter-reset:item}
+.protocol li{counter-increment:item;display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);align-items:flex-start}
+.protocol li:before{content:counter(item);flex:0 0 28px;height:28px;border-radius:9px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-size:12px;font-weight:900}
+.protocol strong{display:block;font-size:14px}.protocol span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.tip{margin-top:15px;background:#f5f7ff;border-radius:13px;padding:13px 15px;color:#46557e;font-size:13px}
+.ai{background:linear-gradient(135deg,#eaf0ff,#f3edff);border-radius:28px;padding:30px;display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center}
+.ai h2{margin-top:8px}.ai p{color:var(--muted)}
+.ai-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ai-item{background:rgba(255,255,255,.85);border:1px solid #e4e6f4;border-radius:14px;padding:13px;font-size:13px;font-weight:750;display:flex;gap:9px;align-items:flex-start}
+.ai-item b{color:var(--blue)}
+.reflection{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.reflection-head{display:flex;justify-content:space-between;gap:18px;align-items:center}
+.reflection h3{font-size:23px;margin:0}.reflection p{margin:4px 0 18px;color:var(--muted)}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check{display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid var(--line);border-radius:13px;font-size:14px}
+.check input{accent-color:var(--blue);width:18px;height:18px;margin-top:2px}
+.progress{height:8px;background:#edf0f7;border-radius:20px;overflow:hidden;margin:16px 0 8px}.progress>div{height:100%;width:0;background:var(--blue);transition:.25s}
+.progress-label{font-size:12px;color:var(--muted);font-weight:800}
+.footer{padding:34px 0 50px;color:var(--muted);font-size:13px}
+.footer-inner{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(14,22,44,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}.modal-box{background:#fff;border-radius:24px;max-width:650px;width:100%;max-height:88vh;overflow:auto;padding:28px;position:relative;box-shadow:0 25px 80px rgba(0,0,0,.2)}
+.modal-close{position:absolute;right:17px;top:15px;border:0;background:#f0f2f8;border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:20px}
+.modal-tag{color:var(--blue);font-weight:900;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.modal-box h2{font-size:32px;margin:8px 40px 10px 0}.modal-box p{color:var(--muted)}
+.modal-box h3{font-size:17px;margin:22px 0 8px}.modal-box ul{padding-left:20px}.modal-box li{margin:8px 0}
+.prompt{background:#f4f6fc;border-radius:14px;padding:15px;font-weight:750;color:#35415f;margin-top:18px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:310px}.step-grid{grid-template-columns:repeat(2,1fr)}.quick-grid{grid-template-columns:repeat(2,1fr)}.ai{grid-template-columns:1fr}}
+@media(max-width:600px){.wrap{padding:0 17px}.nav{padding:10px 17px}.navlinks{display:none;position:absolute;top:59px;left:0;right:0;background:#fff;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.show{display:flex}.menu-btn{display:block}.hero{padding:38px 0 24px}h1{font-size:46px}.lead{font-size:17px}.hero-art{min-height:260px}.section{padding:32px 0}.step-grid{gap:10px}.step-card{padding:14px;min-height:240px}.step-card h3{font-size:17px}.quick{padding:22px 17px}.quick-grid{gap:8px}.quick-item{padding:12px}.panel-grid,.ai-list,.checks{grid-template-columns:1fr}.panel{padding:19px}.ai{padding:22px 18px}.section-head{display:block}.reflection{padding:19px}}
+@media print{.topbar,.actions,.quick,.footer,.btn{display:none!important}body{background:#fff}.hero{padding:20px 0}.step-card,.panel,.reflection{break-inside:avoid;box-shadow:none}.modal{display:none!important}}
+
+/* Modo oscuro: se activa desde el botón de la barra superior. */
+:root[data-theme="dark"]{
+ --ink:#eef2ff;--muted:#aab4ce;--paper:#101525;--white:#192238;--line:#2b3650;
+ --blue:#91a7ff;--blue-soft:#26345b;--orange:#ffc16d;--orange-soft:#46351f;
+ --green:#65d5b1;--green-soft:#1d403b;--pink:#ff9abd;--pink-soft:#48283b;
+ --purple:#b59aff;--purple-soft:#352b50;--teal:#78d5e2;--teal-soft:#1e3d4a;
+ --shadow:0 12px 35px rgba(0,0,0,.24);
+}
+:root[data-theme="dark"] .topbar{background:rgba(16,21,37,.9)}
+:root[data-theme="dark"] .brand-mark{background:#e8edff;color:#17213b}
+:root[data-theme="dark"] .eyebrow{background:#26345b;color:#b8c6ff}
+:root[data-theme="dark"] .quote,
+:root[data-theme="dark"] .step-card,
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .reflection,
+:root[data-theme="dark"] .modal-box{background:var(--white);border-color:var(--line);color:var(--ink)}
+:root[data-theme="dark"] .hero-art{background:linear-gradient(145deg,#26345b,#352b50 55%,#46351f)}
+:root[data-theme="dark"] .floating{background:#202b43;border-color:#35415d;color:#eef2ff}
+:root[data-theme="dark"] .btn-light{background:#202b43;border-color:var(--line);color:var(--ink)}
+:root[data-theme="dark"] .btn-primary{background:#dce4ff;color:#17213b;border-color:#dce4ff}
+:root[data-theme="dark"] .tip{background:#26314a;color:#cbd5f1}
+:root[data-theme="dark"] .ai{background:linear-gradient(135deg,#202e50,#302748)}
+:root[data-theme="dark"] .ai-item{background:#202b43;border-color:#3a4560;color:var(--ink)}
+:root[data-theme="dark"] .prompt{background:#26314a;color:#dce4ff}
+:root[data-theme="dark"] .check{border-color:var(--line)}
+:root[data-theme="dark"] .progress{background:#303b54}
+:root[data-theme="dark"] .modal-close{background:#303b54;color:#fff}
+:root[data-theme="dark"] .navlinks{color:var(--muted)}
+:root[data-theme="dark"] .navlinks a:hover{color:var(--blue)}
+:root[data-theme="dark"] .navlinks.show{background:#192238;border-color:var(--line)}
+:root[data-theme="dark"] .menu-btn{background:var(--blue-soft);color:var(--blue)}
+:root[data-theme="dark"] .step-card:hover{border-color:#6578bd}
+:root[data-theme="dark"] .step-icon{filter:saturate(.85)}
+:root[data-theme="dark"] .modal{background:rgba(0,0,0,.72)}
+:root[data-theme="dark"] .hero-art svg path[stroke="#fff"]{stroke:#26314a}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Ajustes adicionales para pantallas pequeñas, tabletas y orientación horizontal. */
+img,svg{max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+.step-card,.panel,.quick-item,.ai-item,.check{min-width:0}
+.hero-grid>*,.ai>*,.panel-grid>*{min-width:0}
+@media(max-width:1050px){
+ .step-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .navlinks{gap:13px}
+}
+@media(max-width:760px){
+ .nav{gap:10px}.brand{font-size:13px}.brand-mark{width:33px;height:33px}
+ .navlinks{gap:14px}
+ .hero-grid{gap:22px}
+ .hero-art{min-height:290px}
+ .step-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .panel-grid{grid-template-columns:1fr}
+ .ai{grid-template-columns:1fr}
+}
+@media(max-width:430px){
+ .wrap{padding-left:14px;padding-right:14px}
+ .nav{padding-left:14px;padding-right:14px}
+ .brand{font-size:11px;letter-spacing:-.02em;gap:7px}
+ #themeBtn{font-size:12px;padding:8px!important}
+ #themeBtn .theme-label{display:none}
+ .hero{padding-top:30px}
+ h1{font-size:clamp(39px,12vw,48px)}
+ .lead{font-size:16px}
+ .quote{font-size:15px;padding:13px 15px}
+ .hero-art{min-height:225px;border-radius:22px}
+ .floating{font-size:11px;padding:7px 9px}
+ .step-grid{grid-template-columns:1fr;gap:11px}
+ .step-card{min-height:0;padding:16px}
+ .step-card h3{margin-top:11px}
+ .card-link{padding-top:10px}
+ .quick-grid{grid-template-columns:1fr 1fr}
+ .quick-item{padding:11px 9px}
+ .quick-item strong{font-size:13px}
+ .quick-item small{font-size:11px}
+ .quick-item .emoji{font-size:22px}
+ .ai-list{grid-template-columns:1fr}
+ .reflection-head{align-items:flex-start}
+ .modal{padding:10px}
+ .modal-box{padding:22px 18px;border-radius:18px;max-height:92vh}
+ .modal-box h2{font-size:27px}
+ .footer-inner{display:block}
+ .footer-inner span{display:block;margin:7px 0}
+}
+@media(max-width:350px){
+ .quick-grid{grid-template-columns:1fr}
+ .actions .btn{width:100%}
+ .brand{font-size:10px}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+ <nav class="nav">
+  <a class="brand" href="#inicio"><span class="brand-mark">↗</span><span>MI FORMA DE TRABAJAR</span></a>
+  <div class="navlinks" id="navlinks"><a href="#pasos">Los 7 pasos</a><a href="#ayuda">Necesito ayuda</a><a href="#ia">Aprender con IA</a><a href="#reflexion">Autoevaluación</a></div>
+  <div style="display:flex;align-items:center;gap:8px">
+   <button class="btn btn-light" id="themeBtn" type="button" aria-label="Activar modo oscuro" aria-pressed="false" title="Cambiar tema" style="padding:9px 11px">🌙 <span class="theme-label">Modo oscuro</span></button>
+   <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </div>
+ </nav>
+</header>
+<main id="inicio">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Una guía para aprender mejor</div>
+   <h1>MI FORMA<br>DE <span>TRABAJAR</span></h1>
+   <p class="lead"><strong>7 pasos para aprender y mejorar.</strong> Una guía para cuando necesitas empezar, concentrarte, superar un bloqueo o dar un paso más.</p>
+   <div class="quote">«No tienes que saber hacerlo todo. Tienes que aprender qué hacer cuando todavía no sabes hacerlo».</div>
+   <div class="actions"><a class="btn btn-primary" href="#pasos">Descubrir los 7 pasos <span>→</span></a><a class="btn btn-light" href="#ayuda">Necesito ayuda ahora</a></div>
+  </div>
+  <div class="hero-art" aria-label="Ilustración de una persona avanzando por siete pasos">
+   <div class="floating float-a">Poco a poco, mejor</div><div class="floating float-b">Aprender es avanzar ✦</div>
+   <svg viewBox="0 0 520 390" role="img" aria-label="Camino ascendente de siete pasos">
+    <path d="M45 320 C130 320 125 270 205 270 S290 215 345 215 S400 145 470 115" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
+    <path d="M45 320 C130 320 125 270 205 270 S290 215 345 215 S400 145 470 115" fill="none" stroke="#b7c5ff" stroke-width="5" stroke-dasharray="3 13" stroke-linecap="round"/>
+    <g transform="translate(60 252)"><rect y="34" width="70" height="52" rx="12" fill="#5577ef"/><rect y="23" width="70" height="16" rx="7" fill="#7892fa"/><circle cx="35" cy="4" r="15" fill="#f4a340"/><path d="M35 -10v-9m-8 12-6-7m22 7 6-7" stroke="#f4a340" stroke-width="4" stroke-linecap="round"/></g>
+    <g transform="translate(170 206)"><rect y="34" width="70" height="52" rx="12" fill="#9270d8"/><rect y="23" width="70" height="16" rx="7" fill="#ae95e9"/><path d="M35 -3c-15 0-19 20-7 28v8h14v-8c12-8 8-28-7-28Z" fill="#f4a340"/><path d="M29 40h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+    <g transform="translate(280 153)"><rect y="34" width="70" height="52" rx="12" fill="#39a9bd"/><rect y="23" width="70" height="16" rx="7" fill="#66c6d5"/><path d="M24 7h22l-3 19H27Z" fill="#fff"/><path d="M29 14h12M29 20h8" stroke="#39a9bd" stroke-width="3" stroke-linecap="round"/></g>
+    <g transform="translate(390 78)"><rect y="34" width="70" height="52" rx="12" fill="#35a889"/><rect y="23" width="70" height="16" rx="7" fill="#67c7aa"/><path d="M35 -9 42 5l15 2-11 11 3 15-14-7-14 7 3-15L13 7l15-2Z" fill="#f4a340"/></g>
+    <circle cx="468" cy="55" r="24" fill="#fff"/><path d="m457 55 8 8 15-18" fill="none" stroke="#35a889" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#17213b" opacity=".8"><circle cx="110" cy="100" r="5"/><circle cx="130" cy="82" r="3"/><circle cx="380" cy="30" r="4"/></g>
+    <path d="M80 355h350" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+   </svg>
+  </div>
+ </div>
+</section>
+<section class="section" id="pasos">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">Mi método</div><h2>Los 7 pasos para aprender y mejorar</h2><p class="section-desc">No siempre tendrás que seguirlos en orden. Úsalos como una brújula: vuelve al paso que necesites cuando lo necesites.</p></div></div>
+  <div class="step-grid">
+   <a class="step-card c1" href="#" data-modal="prepare"><div class="step-top"><span class="step-num">PASO 01</span><span class="step-icon"><svg viewBox="0 0 40 40"><rect x="7" y="9" width="26" height="24" rx="4" fill="none" stroke="#5577ef" stroke-width="2.5"/><path d="M13 16h14M13 22h9M13 28h7" stroke="#5577ef" stroke-width="2.5" stroke-linecap="round"/><path d="m25 5 3 3 6-6" fill="none" stroke="#f4a340" stroke-width="3" stroke-linecap="round"/></svg></span></div><h3>Me preparo</h3><p>Preparo mi espacio, entiendo qué tengo que conseguir y reúno lo que necesito.</p><span class="card-link">Ver cómo hacerlo →</span></a>
+   <a class="step-card c2" href="#" data-modal="think"><div class="step-top"><span class="step-num">PASO 02</span><span class="step-icon"><svg viewBox="0 0 40 40"><path d="M20 5c-8 0-12 6-12 12 0 5 3 8 7 11v5h10v-5c4-3 7-6 7-11 0-7-5-12-12-12Z" fill="none" stroke="#e99a35" stroke-width="2.5"/><path d="M15 37h10M15 16c1-4 4-5 7-5" stroke="#e99a35" stroke-width="2.5" stroke-linecap="round"/><path d="m29 4 2-3m4 8 3-1" stroke="#e99a35" stroke-width="2.5" stroke-linecap="round"/></svg></span></div><h3>Pienso</h3><p>Analizo el reto, recuerdo lo que sé y pienso en posibles soluciones antes de actuar.</p><span class="card-link">Ver cómo hacerlo →</span></a>
+   <a class="step-card c3" href="#" data-modal="plan"><div class="step-top"><span class="step-num">PASO 03</span><span class="step-icon"><svg viewBox="0 0 40 40"><rect x="8" y="6" width="24" height="29" rx="4" fill="none" stroke="#9270d8" stroke-width="2.5"/><path d="m13 15 2 2 4-5m2 5h6m-14 7 2 2 4-5m2 5h6" fill="none" stroke="#9270d8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Planifico</h3><p>Divido el trabajo en tareas pequeñas y decido cuál será mi primer paso.</p><span class="card-link">Ver cómo hacerlo →</span></a>
+   <a class="step-card c4" href="#" data-modal="focus"><div class="step-top"><span class="step-num">PASO 04</span><span class="step-icon"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#39a9bd" stroke-width="2.5"/><circle cx="20" cy="20" r="8" fill="none" stroke="#39a9bd" stroke-width="2.5"/><circle cx="20" cy="20" r="2.5" fill="#39a9bd"/><path d="m29 11 6-6" stroke="#39a9bd" stroke-width="3" stroke-linecap="round"/></svg></span></div><h3>Me concentro</h3><p>Trabajo en una cosa cada vez y aprendo a recuperar la atención cuando me distraigo.</p><span class="card-link">Ver cómo hacerlo →</span></a>
+   <a class="step-card c5" href="#" data-modal="persist"><div class="step-top"><span class="step-num">PASO 05</span><span class="step-icon"><svg viewBox="0 0 40 40"><path d="M8 32h24M11 32V24h7v8m4 0V15h7v17m-7-17 3-4 3 4" fill="none" stroke="#e979a5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="m9 17 5-5 4 3 8-9" fill="none" stroke="#e979a5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Persevero</h3><p>Si algo no funciona, no abandono: analizo, pruebo otras vías y pido ayuda con criterio.</p><span class="card-link">Ver cómo hacerlo →</span></a>
+   <a class="step-card c6" href="#" data-modal="improve"><div class="step-top"><span class="step-num">PASO 06</span><span class="step-icon"><svg viewBox="0 0 40 40"><path d="M9 29 25 13l5 5-16 16H9Z" fill="none" stroke="#35a889" stroke-width="2.5" stroke-linejoin="round"/><path d="m22 16 5 5M24 7l2-4m6 9 4-1M13 9l-3-3" stroke="#35a889" stroke-width="2.5" stroke-linecap="round"/><path d="m8 34 4-1" stroke="#35a889" stroke-width="2.5" stroke-linecap="round"/></svg></span></div><h3>Mejoro</h3><p>No me conformo con lo primero. Compruebo, reviso y busco cómo hacerlo mejor.</p><span class="card-link">Ver cómo hacerlo →</span></a>
+   <a class="step-card c7" href="#" data-modal="reflect"><div class="step-top"><span class="step-num">PASO 07</span><span class="step-icon"><svg viewBox="0 0 40 40"><path d="M9 8h22v25H9z" fill="none" stroke="#e99a35" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 15h12m-12 6h12m-12 6h7" stroke="#e99a35" stroke-width="2.5" stroke-linecap="round"/><path d="m27 4 3 3 5-5" fill="none" stroke="#35a889" stroke-width="2.5" stroke-linecap="round"/></svg></span></div><h3>Reflexiono</h3><p>Reconozco qué he aprendido, qué he superado y qué puedo intentar de otra manera.</p><span class="card-link">Ver cómo hacerlo →</span></a>
+  </div>
+ </div>
+</section>
+<section class="section" id="ayuda">
+ <div class="wrap">
+  <div class="quick">
+   <div class="kicker">Atajos para el día a día</div><h2>¿Qué me está pasando ahora?</h2><p class="section-desc">No necesitas resolverlo todo de golpe. Encuentra la situación que se parece a la tuya y sigue los pasos.</p>
+   <div class="quick-grid">
+    <button class="quick-item" data-modal="distract"><span class="emoji">🎯</span><strong>Me he distraído</strong><small>Cómo recuperar el foco</small></button>
+    <button class="quick-item" data-modal="blocked"><span class="emoji">🧩</span><strong>Estoy bloqueado</strong><small>Qué hacer cuando no avanzo</small></button>
+    <button class="quick-item" data-modal="mistake"><span class="emoji">🔧</span><strong>Me he equivocado</strong><small>Convertir el error en aprendizaje</small></button>
+    <button class="quick-item" data-modal="ask"><span class="emoji">🙋</span><strong>Necesito ayuda</strong><small>Cómo pedirla bien</small></button>
+    <button class="quick-item" data-modal="done"><span class="emoji">🚀</span><strong>Ya he terminado</strong><small>Cómo dar un paso más</small></button>
+    <button class="quick-item" data-modal="organize"><span class="emoji">🗓️</span><strong>No me organizo</strong><small>Ordenar tareas y tiempo</small></button>
+    <button class="quick-item" data-modal="computer"><span class="emoji">💻</span><strong>Me distrae el ordenador</strong><small>Usarlo como herramienta</small></button>
+    <button class="quick-item" data-modal="responsible"><span class="emoji">🌱</span><strong>Quiero ser más autónomo</strong><small>Hacerme responsable</small></button>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">Protocolos que puedo repetir</div><h2>Cuando algo se complica</h2><p class="section-desc">Tener un plan no significa que todo vaya a salir bien. Significa que sé qué puedo intentar cuando no sale.</p></div></div>
+  <div class="panel-grid">
+   <article class="panel"><h3>🧩 La escalera del desbloqueo</h3><p>Cuando no sé cómo continuar, subo un peldaño cada vez.</p><ol class="protocol"><li><div><strong>Paro</strong><span>Respiro y dejo de hacer clic sin pensar.</span></div></li><li><div><strong>Analizo</strong><span>¿Qué intento conseguir? ¿Qué está fallando exactamente?</span></div></li><li><div><strong>Divido</strong><span>Convierto el problema grande en partes más pequeñas.</span></div></li><li><div><strong>Pruebo</strong><span>Hago una prueba sencilla y observo qué ocurre.</span></div></li><li><div><strong>Investigo</strong><span>Consulto apuntes, documentación o fuentes fiables.</span></div></li><li><div><strong>Pido ayuda</strong><span>Explico qué quiero hacer, qué he probado y dónde me atasco.</span></div></li></ol><div class="tip">Pedir ayuda no es rendirse. Es explicar el problema para poder avanzar.</div></article>
+   <article class="panel"><h3>🎯 Recuperar la atención</h3><p>Distraerse puede pasar. Lo importante es aprender a volver.</p><ol class="protocol"><li><div><strong>Me doy cuenta</strong><span>Reconozco que estoy haciendo otra cosa.</span></div></li><li><div><strong>Identifico la distracción</strong><span>¿Es una notificación, una pestaña, un juego o un pensamiento?</span></div></li><li><div><strong>Recuerdo mi objetivo</strong><span>¿Qué tarea concreta estaba haciendo?</span></div></li><li><div><strong>Quito el obstáculo</strong><span>Cierro lo que no necesito y dejo visible mi tarea.</span></div></li><li><div><strong>Vuelvo con un paso pequeño</strong><span>Hago solo la siguiente acción necesaria.</span></div></li></ol><div class="tip">No se trata de no distraerse nunca. Se trata de entrenar la capacidad de volver.</div></article>
+   <article class="panel"><h3>🔧 Cuando me equivoco</h3><p>Un error no dice que no valgo. Me da información para mejorar.</p><ol class="protocol"><li><div><strong>No lo oculto</strong><span>Acepto que algo no ha salido como esperaba.</span></div></li><li><div><strong>Observo qué ha ocurrido</strong><span>Busco el momento o la decisión que ha provocado el error.</span></div></li><li><div><strong>Formulo una hipótesis</strong><span>Pienso qué podría cambiar para corregirlo.</span></div></li><li><div><strong>Pruebo una solución</strong><span>Cambio una cosa cada vez para saber qué funciona.</span></div></li><li><div><strong>Aprendo de ello</strong><span>Me quedo con lo que ahora sé y antes no sabía.</span></div></li></ol><div class="tip">Equivocarme forma parte del proceso. Repetir sin aprender del error, no.</div></article>
+   <article class="panel"><h3>🙋 Cómo pedir ayuda</h3><p>Antes de decir «no me sale», preparo la pregunta.</p><ol class="protocol"><li><div><strong>Explico mi objetivo</strong><span>«Estoy intentando conseguir…»</span></div></li><li><div><strong>Explico qué he probado</strong><span>«He intentado… y ha ocurrido…»</span></div></li><li><div><strong>Enseño dónde me atasco</strong><span>Comparto el mensaje de error, captura o resultado.</span></div></li><li><div><strong>Hago una pregunta concreta</strong><span>«¿Me puedes orientar sobre este paso?»</span></div></li><li><div><strong>Compruebo que lo entiendo</strong><span>Intento repetirlo por mí mismo y explicarlo.</span></div></li></ol><div class="tip">No necesito que hagan el trabajo por mí. Necesito orientación para poder hacerlo.</div></article>
+  </div>
+ </div>
+</section>
+<section class="section" id="ia">
+ <div class="wrap">
+  <div class="ai">
+   <div><div class="kicker">Tecnología con sentido</div><h2>La IA puede ayudarte a aprender. No debe pensar por ti.</h2><p>Utiliza la inteligencia artificial como apoyo, no como sustituta de tu curiosidad, tus decisiones y tu esfuerzo.</p><div class="prompt">La regla: nunca entregues una solución que no seas capaz de explicar, defender y modificar.</div></div>
+   <div class="ai-list">
+    <div class="ai-item"><b>01</b><span><strong>Piensa antes de preguntar.</strong><br>Intenta comprender el reto y plantea tus primeras ideas.</span></div>
+    <div class="ai-item"><b>02</b><span><strong>Pregunta para aprender.</strong><br>Pide pistas, ejemplos o explicaciones paso a paso.</span></div>
+    <div class="ai-item"><b>03</b><span><strong>Contrasta la respuesta.</strong><br>Comprueba los datos y busca fuentes fiables.</span></div>
+    <div class="ai-item"><b>04</b><span><strong>No aceptes lo primero.</strong><br>Valora si responde realmente a lo que necesitas.</span></div>
+    <div class="ai-item"><b>05</b><span><strong>Experimenta y modifica.</strong><br>Prueba, cambia y construye tu propia solución.</span></div>
+    <div class="ai-item"><b>06</b><span><strong>Explica lo que has hecho.</strong><br>Si no puedes explicarlo, todavía necesitas aprenderlo.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section" id="reflexion">
+ <div class="wrap">
+  <div class="reflection">
+   <div class="reflection-head"><div><div class="kicker">Un minuto para aprender de mí</div><h3>¿Cómo he trabajado hoy?</h3><p>Marca las frases que describen tu sesión. No es un examen: es una oportunidad para conocerte mejor.</p></div><span style="font-size:38px">🌱</span></div>
+   <div class="checks" id="checks">
+    <label class="check"><input type="checkbox"><span>He entendido qué tenía que conseguir.</span></label>
+    <label class="check"><input type="checkbox"><span>He pensado antes de empezar a hacer.</span></label>
+    <label class="check"><input type="checkbox"><span>He organizado el trabajo en pasos.</span></label>
+    <label class="check"><input type="checkbox"><span>He intentado mantener la atención.</span></label>
+    <label class="check"><input type="checkbox"><span>Cuando me he bloqueado, he probado alternativas.</span></label>
+    <label class="check"><input type="checkbox"><span>He pedido ayuda explicando el problema.</span></label>
+    <label class="check"><input type="checkbox"><span>He revisado y mejorado mi trabajo.</span></label>
+    <label class="check"><input type="checkbox"><span>Puedo explicar lo que he aprendido.</span></label>
+   </div>
+   <div class="progress"><div id="progressBar"></div></div><div class="progress-label" id="progressLabel">0 de 8 hábitos conseguidos hoy</div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button class="btn btn-primary" id="resetChecks">Volver a empezar</button><button class="btn btn-light" onclick="window.print()">Imprimir esta guía</button></div>
+   <div class="tip" style="margin-top:20px">Piensa también: <strong>¿Qué ha sido lo más difícil de hoy? ¿Qué he hecho para superarlo? ¿Qué probaré la próxima vez?</strong></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span><strong>MI FORMA DE TRABAJAR</strong> · 7 pasos para aprender y mejorar</span><span>Aprender no es hacerlo todo bien a la primera. Es descubrir cómo seguir avanzando.</span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Cerrar">×</button><div class="modal-tag" id="modalTag">GUÍA PRÁCTICA</div><h2 id="modalTitle"></h2><div id="modalBody"></div></div></div>
+<script>
+
+const themeBtn=document.getElementById('themeBtn');
+const themeLabel=themeBtn.querySelector('.theme-label');
+function applyTheme(theme){
+ document.documentElement.dataset.theme=theme;
+ const dark=theme==='dark';
+ themeBtn.innerHTML=(dark?'☀️':'🌙')+' <span class="theme-label">'+(dark?'Modo claro':'Modo oscuro')+'</span>';
+ themeBtn.setAttribute('aria-label',dark?'Activar modo claro':'Activar modo oscuro');
+ themeBtn.setAttribute('aria-pressed',String(dark));
+}
+let savedTheme=null;
+try{savedTheme=localStorage.getItem('mi-forma-tema')}catch(e){}
+const initialTheme=savedTheme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+applyTheme(initialTheme);
+themeBtn.addEventListener('click',()=>{
+ const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+ applyTheme(next);
+ try{localStorage.setItem('mi-forma-tema',next)}catch(e){}
+});
+
+const guides={
+prepare:{tag:"PASO 01 · EMPEZAR CON BUEN PIE",title:"Me preparo",intro:"Antes de empezar, preparo las condiciones para poder trabajar.",steps:[["Preparo mi espacio","Tengo a mano lo que necesito y retiro lo que me puede distraer."],["Leo el objetivo","Me aseguro de entender qué tengo que conseguir y cómo sabré que lo he logrado."],["Reviso lo que necesito","Consulto apuntes, instrucciones, materiales y conocimientos previos."],["Me pongo en marcha","Empiezo por una acción pequeña y concreta."]],tip:"No empieces preguntando «¿qué hago?». Empieza preguntando «¿qué tengo que conseguir?»."},
+think:{tag:"PASO 02 · ANTES DE ACTUAR",title:"Pienso",intro:"Dedicar un momento a pensar puede ahorrarme muchos intentos a ciegas.",steps:[["Comprendo el reto","Lo explico con mis propias palabras. ¿Qué problema tengo que resolver?"],["Recuerdo lo que sé","¿He hecho algo parecido? ¿Qué conocimientos puedo aprovechar?"],["Imagino posibilidades","Pienso al menos dos caminos o soluciones posibles."],["Elijo cómo empezar","Decido qué puedo probar primero y qué resultado espero."]],tip:"No necesito tener toda la solución. Necesito una primera idea razonada."},
+plan:{tag:"PASO 03 · ORGANIZAR EL CAMINO",title:"Planifico",intro:"Un reto grande se vuelve más manejable cuando lo divido en partes.",steps:[["Anoto las tareas","Escribo qué pasos necesito completar."],["Ordeno los pasos","Identifico qué debo hacer primero y qué depende de otras tareas."],["Calculo el tiempo","Hago una estimación realista y dejo margen para comprobar."],["Empiezo por una tarea","Me centro en el siguiente paso, no en todo el proyecto a la vez."]],tip:"Si una tarea parece demasiado grande, probablemente todavía puedo dividirla."},
+focus:{tag:"PASO 04 · CUIDAR LA ATENCIÓN",title:"Me concentro",intro:"La concentración no aparece por arte de magia: puedo crear condiciones para favorecerla.",steps:[["Elijo una tarea concreta","Decido qué voy a hacer durante este rato."],["Preparo el entorno","Cierro pestañas, juegos y aplicaciones que no necesito."],["Trabajo en una cosa cada vez","Evito saltar continuamente entre tareas."],["Recupero el foco","Si me distraigo, lo reconozco y vuelvo al siguiente paso."],["Hago una pausa consciente","Cuando lo necesito, descanso un momento y retomo el trabajo."]],tip:"Distraerse no es fracasar. Aprender a volver también es entrenar la atención."},
+persist:{tag:"PASO 05 · SEGUIR ADELANTE",title:"Persevero",intro:"Que algo no salga a la primera no significa que no pueda conseguirlo.",steps:[["Acepto el bloqueo","No me insulto ni abandono. Reconozco que necesito otra estrategia."],["Localizo el problema","Identifico qué parte funciona y cuál no."],["Cambio una cosa","Pruebo una alternativa pequeña y observo el resultado."],["Busco información","Consulto documentación, apuntes o ejemplos fiables."],["Pido ayuda con contexto","Explico mi objetivo, mis intentos y la dificultad concreta."]],tip:"Perseverar no es repetir lo mismo sin parar. Es seguir buscando caminos con intención."},
+improve:{tag:"PASO 06 · IR UN PASO MÁS ALLÁ",title:"Mejoro",intro:"Terminar no siempre significa que el trabajo esté acabado. Siempre puedo revisar si cumple su propósito.",steps:[["Compruebo que funciona","Pruebo el resultado y reviso los requisitos."],["Busco errores","Compruebo detalles, casos que no había previsto y posibles fallos."],["Me hago preguntas","¿Se entiende? ¿Es útil? ¿Se puede hacer más sencillo?"],["Pruebo una mejora","Elijo una mejora concreta, la aplico y compruebo su efecto."],["Explico mis decisiones","Puedo justificar por qué he elegido esta solución."]],tip:"La primera respuesta no es el final del trabajo. Es el principio."},
+reflect:{tag:"PASO 07 · APRENDER DE LA EXPERIENCIA",title:"Reflexiono",intro:"Cuando pienso sobre cómo he trabajado, puedo mejorar la próxima vez.",steps:[["Reconozco lo que he conseguido","¿Qué sé hacer ahora que antes no sabía?"],["Identifico la dificultad","¿Qué me ha costado más y por qué?"],["Valoro mis estrategias","¿Qué me ha ayudado a avanzar? ¿Qué no ha funcionado?"],["Elijo un próximo objetivo","¿Qué quiero intentar hacer mejor la próxima vez?"]],tip:"No compares tu progreso con el de los demás. Compáralo con tu punto de partida."},
+distract:{tag:"PROTOCOLO · RECUPERAR EL FOCO",title:"Me he distraído. ¿Y ahora qué?",intro:"A todo el mundo le pasa. Lo importante es reconocerlo y volver.",steps:[["Me doy cuenta","Reconozco que estoy haciendo algo distinto de mi tarea."],["Identifico qué me ha distraído","¿Una notificación, una pestaña, un juego, una conversación?"],["Recuerdo mi objetivo","¿Qué estaba intentando conseguir justo antes?"],["Retiro el obstáculo","Cierro lo que no necesito o aparto la distracción."],["Vuelvo con un paso pequeño","Retomo la siguiente acción concreta, sin reprocharme el tiempo perdido."]],tip:"No necesitas recuperar todo el tiempo perdido de golpe. Solo volver a empezar."},
+blocked:{tag:"PROTOCOLO · DESBLOQUEARME",title:"Estoy bloqueado. ¿Qué puedo hacer?",intro:"No te quedes esperando a que aparezca la solución. Sigue esta escalera.",steps:[["PARA","Respira. Deja de probar cosas al azar."],["ANALIZA","¿Qué quiero conseguir? ¿Qué ocurre? ¿Qué esperaba que ocurriera?"],["DIVIDE","Separa el problema en partes más pequeñas."],["PRUEBA","Haz una prueba sencilla y observa el resultado."],["INVESTIGA","Consulta apuntes, documentación o fuentes fiables."],["PIDE AYUDA","Explica qué intentas hacer, qué has probado y dónde te atascas."]],tip:"La pregunta útil no es solo «¿me ayudas?», sino «esto es lo que intento y esto es lo que no consigo»."},
+mistake:{tag:"PROTOCOLO · APRENDER DEL ERROR",title:"Me he equivocado",intro:"El error es información. Puedo utilizarlo para entender mejor.",steps:[["Lo acepto","No lo escondo ni lo convierto en una etiqueta sobre mí."],["Observo qué ha pasado","Busco qué decisión, dato o paso ha provocado el resultado."],["Pienso una explicación","Formulo una hipótesis sobre la causa."],["Pruebo una corrección","Cambio algo y compruebo si mejora."],["Me quedo con el aprendizaje","Anoto qué haré de otra manera la próxima vez."]],tip:"Equivocarme no me hace menos capaz. Aprender del error me hace avanzar."},
+ask:{tag:"PROTOCOLO · PEDIR AYUDA",title:"¿Cómo pido ayuda?",intro:"Pedir ayuda es una habilidad. Cuanto mejor explico el problema, mejor orientación puedo recibir.",steps:[["Mi objetivo","«Estoy intentando conseguir…»"],["Lo que he probado","«He hecho estos pasos…»"],["Lo que ha ocurrido","«El resultado ha sido… / aparece este error…»"],["Mi duda concreta","«No entiendo por qué… / ¿me puedes orientar sobre…?»"],["Lo intento de nuevo","Después de recibir ayuda, pruebo por mí mismo y compruebo que lo entiendo."]],tip:"Pedir que te den la respuesta no es lo mismo que pedir ayuda para aprender a encontrarla."},
+done:{tag:"PROTOCOLO · SEGUIR MEJORANDO",title:"He terminado. ¿Y ahora qué?",intro:"Si has terminado antes de tiempo, puedes aprovecharlo para mejorar tu trabajo y aprender algo nuevo.",steps:[["Compruebo los requisitos","¿He hecho todo lo que se pedía?"],["Pruebo el resultado","¿Funciona en distintas situaciones? ¿Hay errores?"],["Busco una mejora","¿Puedo hacerlo más claro, sencillo, útil o accesible?"],["Investigo una alternativa","¿Existe otra forma de resolverlo?"],["Preparo cómo explicarlo","¿Puedo contar qué he hecho y por qué?"]],tip:"No esperes siempre a que alguien te dé otra tarea. Aprende a encontrar el siguiente reto."},
+organize:{tag:"PROTOCOLO · ORGANIZARME",title:"¿Cómo puedo organizarme?",intro:"Organizarme no es llenar una lista interminable. Es decidir qué importa y cuál es el siguiente paso.",steps:[["Anoto lo que tengo que hacer","Saco las tareas de mi cabeza y las pongo por escrito."],["Elijo prioridades","Distingo lo urgente, lo importante y lo que puede esperar."],["Divido las tareas","Convierto cada tarea en acciones que pueda empezar."],["Estimo el tiempo","Calculo cuánto puedo tardar y reviso si mi cálculo era realista."],["Reviso mi avance","Compruebo qué he terminado y reajusto el plan."]],tip:"Cuando no sepas por dónde empezar, elige una tarea pequeña que te acerque al objetivo."},
+computer:{tag:"PROTOCOLO · USAR BIEN LA TECNOLOGÍA",title:"El ordenador es mi herramienta",intro:"El ordenador puede ayudarme a crear, investigar y aprender. Yo decido cómo lo utilizo.",steps:[["Abro solo lo necesario","Preparo las aplicaciones y pestañas que necesito para la tarea."],["Evito saltar entre actividades","Una tarea cada vez. Los juegos y redes pueden esperar al descanso."],["Uso la tecnología con intención","Cada búsqueda, aplicación o herramienta debe ayudarme a avanzar."],["Utilizo la IA para aprender","Pido explicaciones y pistas; compruebo y entiendo las respuestas."],["Cierro y reviso","Al terminar, cierro lo que no necesito y compruebo mi trabajo."]],tip:"La herramienta no decide por mí. Yo soy responsable de cómo la utilizo."},
+responsible:{tag:"PROTOCOLO · AUTONOMÍA",title:"Soy responsable de mi aprendizaje",intro:"Ser autónomo no significa hacerlo todo solo. Significa implicarme y tomar decisiones cada vez mejores.",steps:[["Entiendo mi compromiso","Sé qué tengo que hacer y por qué es importante."],["Doy el primer paso","No espero siempre a que alguien me recuerde cada acción."],["Busco alternativas","Si algo falla, intento analizarlo antes de abandonar."],["Pido ayuda cuando la necesito","No me quedo bloqueado por orgullo ni espero que lo hagan por mí."],["Reviso mi trabajo","Me aseguro de que cumple el objetivo y puedo explicar lo aprendido."]],tip:"La autonomía se construye practicando. No tienes que saber hacerlo todo desde el primer día."}
+};
+const modal=document.getElementById('modal'), title=document.getElementById('modalTitle'), body=document.getElementById('modalBody'), tag=document.getElementById('modalTag');
+function openGuide(key){const g=guides[key];if(!g)return;tag.textContent=g.tag;title.textContent=g.title;body.innerHTML='<p>'+g.intro+'</p><ol class="protocol">'+g.steps.map(s=>'<li><div><strong>'+s[0]+'</strong><span>'+s[1]+'</span></div></li>').join('')+'</ol><div class="tip">'+g.tip+'</div>';modal.classList.add('open');document.body.style.overflow='hidden';}
+function closeGuide(){modal.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('[data-modal]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();openGuide(el.dataset.modal)}));
+document.getElementById('modalClose').addEventListener('click',closeGuide);
+modal.addEventListener('click',e=>{if(e.target===modal)closeGuide()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeGuide()});
+const checks=[...document.querySelectorAll('#checks input')],bar=document.getElementById('progressBar'),label=document.getElementById('progressLabel');
+function updateProgress(){const n=checks.filter(c=>c.checked).length;bar.style.width=(n/checks.length*100)+'%';label.textContent=n+' de '+checks.length+' hábitos conseguidos hoy';}
+checks.forEach(c=>c.addEventListener('change',updateProgress));
+document.getElementById('resetChecks').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);updateProgress()});
+const menuBtn=document.getElementById('menuBtn');
+menuBtn.addEventListener('click',()=>{
+ const links=document.getElementById('navlinks');
+ const opened=links.classList.toggle('show');
+ menuBtn.setAttribute('aria-expanded',String(opened));
+ menuBtn.setAttribute('aria-label',opened?'Cerrar menú':'Abrir menú');
+});
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{
+ document.getElementById('navlinks').classList.remove('show');
+ menuBtn.setAttribute('aria-expanded','false');
+ menuBtn.setAttribute('aria-label','Abrir menú');
+}));
+</script>
+</body></html>
